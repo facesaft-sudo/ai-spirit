@@ -2,6 +2,8 @@
 
 # AI Spirit – connector for Claude, ChatGPT and Gemini CLI
 
+[![M8ven Score](https://m8ven.ai/badge/mcp/facesaft-sudo-ai-spirit-cvkucx?v=12be87f03802be25d5776eccb6ecd27f)](https://m8ven.ai/mcp/facesaft-sudo-ai-spirit-cvkucx?s=readme)
+
 AI Spirit is a personal assistant that runs on your own Windows PC. This repository only contains the small connection files that let an AI app talk to **your own** Spirit through the AI Spirit connector at `https://relay.get-ai-spirit.com/mcp`. It contains no Spirit software and no data.
 
 **What the AI can do:** search the notes and files you shared with Spirit, read a note, explore connections in your notes (knowledge map) and save a new draft in your Spirit work folder.
